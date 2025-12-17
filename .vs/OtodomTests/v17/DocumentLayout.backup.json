@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\features\\otodomplauth.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\features\\otodomplauth.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\hooks\\dataconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\hooks\\dataconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\hooks\\hooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\hooks\\hooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\pages\\mainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\pages\\mainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\tests\\otodomautotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\tests\\otodomautotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\aqualityconfiguration.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\aqualityconfiguration.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|c:\\users\\ilya.suhaka\\source\\repos\\otodomtests\\otodomtests\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C328C14E-EE37-40D2-BAC0-F9F375811392}|OtodomTests\\OtodomTests.csproj|solutionrelative:otodomtests\\nlog.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hooks.cs",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Hooks\\Hooks.cs",
+              "RelativeDocumentMoniker": "OtodomTests\\Hooks\\Hooks.cs",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Hooks\\Hooks.cs",
+              "RelativeToolTip": "OtodomTests\\Hooks\\Hooks.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:48:15.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataConfigurations.cs",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Hooks\\DataConfigurations.cs",
+              "RelativeDocumentMoniker": "OtodomTests\\Hooks\\DataConfigurations.cs",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Hooks\\DataConfigurations.cs",
+              "RelativeToolTip": "OtodomTests\\Hooks\\DataConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:48:18.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AqualityConfiguration.json",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\AqualityConfiguration.json",
+              "RelativeDocumentMoniker": "OtodomTests\\AqualityConfiguration.json",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\AqualityConfiguration.json",
+              "RelativeToolTip": "OtodomTests\\AqualityConfiguration.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T08:43:24.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\appsettings.json",
+              "RelativeDocumentMoniker": "OtodomTests\\appsettings.json",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\appsettings.json",
+              "RelativeToolTip": "OtodomTests\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T14:47:57.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\AppSettings.cs",
+              "RelativeDocumentMoniker": "OtodomTests\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\AppSettings.cs",
+              "RelativeToolTip": "OtodomTests\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:48:00.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OtodomAutoTests.cs",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Tests\\OtodomAutoTests.cs",
+              "RelativeDocumentMoniker": "OtodomTests\\Tests\\OtodomAutoTests.cs",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Tests\\OtodomAutoTests.cs",
+              "RelativeToolTip": "OtodomTests\\Tests\\OtodomAutoTests.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAA+wJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:48:04.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.cs",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Pages\\MainPage.cs",
+              "RelativeDocumentMoniker": "OtodomTests\\Pages\\MainPage.cs",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Pages\\MainPage.cs",
+              "RelativeToolTip": "OtodomTests\\Pages\\MainPage.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAuwAUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:48:10.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OtodomPlAuth.feature",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Features\\OtodomPlAuth.feature",
+              "RelativeDocumentMoniker": "OtodomTests\\Features\\OtodomPlAuth.feature",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\Features\\OtodomPlAuth.feature",
+              "RelativeToolTip": "OtodomTests\\Features\\OtodomPlAuth.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAASFSURBVEhLjVVpbBVVFP7m7X1btS1dnqR00TZCKIhtA9WiQIiJBn9hfxRNEzEk9AclscQN40LSmNQuRiL\u002BEJSECDH6g5hgiRKLNi2WlAIPlEZrq3R7tLWvy\u002BvbZ/zuvOlbsDX9Jt/MOefOPefOOefekbAanHMBStRKyUIqkOCHzRrAniF1eEUoirJygCqLDmXGfFRbK6FDFS2FZDopk9PkEGSlBz8FrsIdHkW3X6HtP1g\u002BwPvkwzk1HH2F0kYykzSQSxDOwuQU2UetFbWey2LgfqQGeIDqRw85YAo3Uns7ZlwVFF51\u002BHzuK3zvD2k2FXrtGcONNDPuGespNZA2YbIbbNiRXQ2DpMdMyAurPg3Va7YiNy0bI4tj4hUBidcmbDYPwysPYCiimcHsJqPP\u002BRjvIkCWqhPP5O7AycoWvLm\u002BAWvMmdiSUYbj5U04VdHOySnT88l6vOzIiakxJN44km7iKo5TKiAlMVlc3vA8MkwPYltmOdbaXKjKqkCJvQjz4QVWW9Q7DgPn74ROegnWROYTKapKq4bL8BolSaThxYIX8IizCDe9v2I\u002B4oMv6kPHRKeaKovejGO/teEv393Y3ASE51IUGD9DV0CtRSxUmVmHQ\u002BnvwiYdFerWzMdxYfuXCMthdE52Y3/vq6yFFVPBaZjp3Gmw415oClE5qk6/Dwr6gk/hQ2\u002BXUGIpskt2Oi9SZeLGzG2cH\u002BuAh05K\u002BRUl9kJMBDyIKBH4\u002BDXjlFdwLiAWvSkmJmpgIsUuVeGXA6jvex0HehtRd\u002BUwrntvaSOpEEV3Gh2aloJ4k2gBFLGceG\u002BJnjtYXIejGxrw1vpDyEtLaQwV\u002Bwv34ey2E2o37crdrlnjiFc5FkCSFnkX21/Fk1mVaNr4Bnay/wvt\u002BVhgWsRKdewtg2SAjfUYXvwbJY5iPOvahS8q27WZcYxqT62LFESxwZwHp\u002B55oQYiIRh1Rlye7EHrwKdqi\u002B4r2IuB\u002BUEU2wtwuOQA\u002BmfcuOT5GXcXx3F\u002B9CKuzdxUXakYjzahO6AGSTTskXQXtlgGKZmFatFZGFdGriUHv\u002By\u002BgIAcRG3PQRQxwMmKFtblNp74YQ/0bNsoMywaQMM4rvmL0TwXEEpiozXPjjHcMUp\u002BoQZY6KAcosN8mPg1d\u002BYGMe734M\u002BFYQyx/9dZ1yLTnMF3gsnO6VRpWnIukHoW7XX8wfujpGhZdWw6OKO25bdjF\u002BGevaPqvy8M4buJS\u002Bj/x62echq4rXl8S/gAX/vmNFtSigSy\u002BEEf8yQDPiE3qzZCFJf/jrgzHacJKcm5AI9upRFZU2ewW46fIalfsMgJ3/hGYJa6UGpaR0sGaaajRCqJFLcx8CyR29E2ewrNkaBmU5EaYAnu0CRqHT\u002Byt8RhI/aIkxS/zJRAhIjlIU\u002BgzduO66F4apaQmqJkmDn0nFNCjdUJRS6jpYUsV8cSmCDfY5jT/KPFC5uMlQMk45wrj0HOcMFPU/ORI\u002BQV9Ida0Rm8hV6xT5fH6gKczRVnyzsMkM3nVTZMN04vuNHhn1fH/werDSBynw693o\u002Ba0WVTsTyAfwENCYeqQkKfxQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-12-17T14:48:22.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NLog.config",
+              "DocumentMoniker": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\NLog.config",
+              "RelativeDocumentMoniker": "OtodomTests\\NLog.config",
+              "ToolTip": "C:\\Users\\ilya.suhaka\\source\\repos\\OtodomTests\\OtodomTests\\NLog.config",
+              "RelativeToolTip": "OtodomTests\\NLog.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-17T14:47:41.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

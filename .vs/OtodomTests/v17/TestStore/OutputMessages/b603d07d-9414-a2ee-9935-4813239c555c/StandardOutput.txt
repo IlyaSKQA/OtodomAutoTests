@@ -1,0 +1,92 @@
+2025-12-17 16:13:20.1274|INFO|OtodomTests.Hooks.Hooks|Browser started and maximized
+Given I open the Otodom MP
+-> done: OtodomAutoTests.GivenIOpenTheOtodomMP() (0,0s)
+When I opened the Otodom MP
+2025-12-17 16:13:20.1540|INFO|16|Navigate to URL - 'https://www.otodom.pl/'
+2025-12-17 16:13:22.4522|INFO|16|Button 'Accept Cookies Button' :: Clicking
+2025-12-17 16:13:22.5231|INFO|16|Waiting for page to load
+-> done: OtodomAutoTests.WhenIOpenedTheOtodomMP() (3,2s)
+Then I see that the Otodom main page is opened
+-> done: OtodomAutoTests.ThenISeeThatTheOtodomMainPageIsOpened() (0,0s)
+When I click My Account button
+2025-12-17 16:13:23.3652|INFO|16|Button 'My Account' :: Clicking
+2025-12-17 16:13:23.4740|INFO|16|Waiting for page to load
+-> done: OtodomAutoTests.WhenIclickMyAccountButton() (0,1s)
+When I login
+2025-12-17 16:13:23.4892|INFO|16|Text Field 'Username' :: Clearing
+2025-12-17 16:13:23.4892|INFO|16|Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com'
+2025-12-17 16:13:27.7514|INFO|16|Text Field 'Password' :: Clearing
+2025-12-17 16:13:27.7514|INFO|16|Text Field 'Password' :: Typing 'Warhammer41k./'
+2025-12-17 16:13:27.8898|INFO|16|Button 'Login button' :: Clicking
+-> done: OtodomAutoTests.WhenIlogin() (4,5s)
+Then I see that I am logged in
+2025-12-17 16:13:28.0179|INFO|16|Button 'My Account Dropdown' :: Clicking
+-> done: OtodomAutoTests.ThenISeeThatIAmLoggedIn() (4,1s)
+When I filled in a search panel and clicked a search button
+2025-12-17 16:13:32.1284|INFO|16|Button 'Apartments Dropdown' :: Clicking
+2025-12-17 16:13:32.2526|INFO|16|Button 'Choose Apartments' :: Clicking
+2025-12-17 16:13:32.3503|INFO|16|Button 'Transactions Dropdown' :: Clicking
+2025-12-17 16:13:32.5098|INFO|16|Button 'Choose Transactions' :: Clicking
+2025-12-17 16:13:32.9400|INFO|16|Text Field 'City Field' :: Clicking
+2025-12-17 16:13:33.0955|INFO|16|Waiting for page to load
+2025-12-17 16:13:33.0955|INFO|16|Button 'Localization Dropdown' :: Clicking
+2025-12-17 16:13:33.2606|INFO|16|Button 'Choose Mazowieckie Wojewodstwo' :: Clicking
+2025-12-17 16:13:34.0674|INFO|16|Button 'Picking Up Warszawa' :: Clicking
+2025-12-17 16:13:34.7839|INFO|16|Button 'Confirm Chosen City' :: Clicking
+2025-12-17 16:13:34.8794|INFO|16|Text Field 'Price Min Field' :: Clicking
+2025-12-17 16:13:34.9584|INFO|16|Waiting for page to load
+2025-12-17 16:13:34.9584|INFO|16|Text Field 'Price Min Field' :: Clearing
+2025-12-17 16:13:34.9584|INFO|16|Text Field 'Price Min Field' :: Typing '1'
+2025-12-17 16:13:35.0183|INFO|16|Waiting for page to load
+2025-12-17 16:13:35.0183|INFO|16|Text Field 'Price Max Field' :: Clearing
+2025-12-17 16:13:35.0183|INFO|16|Text Field 'Price Max Field' :: Typing '10000'
+2025-12-17 16:13:35.0967|INFO|16|Waiting for page to load
+2025-12-17 16:13:35.0967|INFO|16|Button 'Distance Dropdown' :: Clicking
+2025-12-17 16:13:35.1638|INFO|16|Button 'Choose Distance' :: Clicking
+2025-12-17 16:13:35.2450|INFO|16|Button 'Apartments Search Button' :: Clicking
+2025-12-17 16:13:35.3593|INFO|16|Waiting for page to load
+2025-12-17 16:13:35.3593|INFO|16|Button 'Modal Close Button' :: Clicking
+-> done: OtodomAutoTests.WhenIFilledInASearchPanelAndClickedASearchButton() (5,8s)
+Then I see that a price result is in the selected range
+2025-12-17 16:13:37.8888|INFO|16|Text Field 'Price Result' :: Getting text from element
+2025-12-17 16:13:37.9245|INFO|16|Text Field 'Price Result' :: Element's text: [3000 zł]
+-> done: OtodomAutoTests.ThenISeeThatAPriceResultIsInTheSelectedRange() (0,1s)
+When I set a surface areas
+2025-12-17 16:13:37.9495|INFO|16|Text Field 'Price Min Field' :: Clicking
+2025-12-17 16:13:38.0460|INFO|16|Waiting for page to load
+2025-12-17 16:13:38.0460|INFO|16|Text Field 'Price Min Field' :: Clearing
+2025-12-17 16:13:38.1616|INFO|16|Waiting for page to load
+2025-12-17 16:13:38.1707|INFO|16|Text Field 'Price Max Field' :: Clearing
+2025-12-17 16:13:38.2632|INFO|16|Waiting for page to load
+2025-12-17 16:13:38.2735|INFO|16|Text Field 'Surface Min Field' :: Clearing
+2025-12-17 16:13:38.2735|INFO|16|Text Field 'Surface Min Field' :: Typing '40'
+2025-12-17 16:13:38.4788|INFO|16|Waiting for page to load
+2025-12-17 16:13:38.5908|INFO|16|Text Field 'Surface Max Field' :: Clearing
+2025-12-17 16:13:38.5908|INFO|16|Text Field 'Surface Max Field' :: Typing '80'
+2025-12-17 16:13:38.7106|INFO|16|Waiting for page to load
+2025-12-17 16:13:38.7196|INFO|16|Button 'Apartments Search Button' :: Clicking
+2025-12-17 16:13:38.7943|INFO|16|Waiting for page to load
+-> done: OtodomAutoTests.WhenISetASurfaceAreas() (0,9s)
+Then I see that surface areas are in the selected range
+2025-12-17 16:13:38.8078|INFO|16|Text Field 'Apartment Size' :: Getting text from element
+2025-12-17 16:13:38.8335|INFO|16|Text Field 'Apartment Size' :: Element's text: [50 m²]
+-> done: OtodomAutoTests.ThenISeeThatSurfaceAreasAreInTheSelectedRange() (0,0s)
+When I open the offer
+2025-12-17 16:13:38.8416|INFO|16|Button 'Rooms Count' :: Clicking
+2025-12-17 16:13:38.9400|INFO|16|Waiting for page to load
+2025-12-17 16:13:38.9400|INFO|16|Button 'Apartments Search Button' :: Clicking
+2025-12-17 16:13:39.0443|INFO|16|Waiting for page to load
+2025-12-17 16:13:39.0478|INFO|16|Button 'Picking Up Offer' :: Clicking
+2025-12-17 16:13:39.1324|INFO|16|Waiting for page to load
+-> done: OtodomAutoTests.WhenIOpenTheOffer() (0,7s)
+Then I see that price and rooms and surface are valid
+2025-12-17 16:13:39.4941|INFO|16|Text Field 'Price Result' :: Getting text from element
+2025-12-17 16:13:39.8902|INFO|16|Text Field 'Price Result' :: Element's text: [3 000 zł]
+2025-12-17 16:13:39.8902|INFO|16|Text Field 'Rooms result' :: Getting text from element
+2025-12-17 16:13:39.9236|INFO|16|Text Field 'Rooms result' :: Element's text: [3]
+-> error:   Assert.That(cleanRooms, Is.EqualTo(roomsCount))
+  Expected: 2
+  But was:  3
+ (0,6s)
+2025-12-17 16:13:40.0849|INFO|16|Closing browser
+2025-12-17 16:13:40.7922|INFO|OtodomTests.Hooks.Hooks|Browser closed

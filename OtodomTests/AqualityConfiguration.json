@@ -1,0 +1,29 @@
+{
+  "browserName": "Chrome",
+  "timeout": {
+    "element": 30,
+    "pageLoad": 30,
+    "script": 30
+  },
+  "driverSettings": {
+    "webDriver": {
+      "chrome": {
+        "arguments": [
+          "--start-maximized",
+          "--disable-notifications",
+          "--disable-popup-blocking",
+          "--disable-infobars",
+          "--disable-search-engine-choice-screen",
+          "--auto-open-devtools-for-tabs"
+        ],
+        "prefs": {
+          "profile.default_content_setting_values.notifications": 2,
+          "profile.default_content_setting_values.popups": 0,
+          "profile.cookie_controls_mode": 0,
+          "profile.default_content_setting_values.cookies": 1,
+          "profile.managed_default_content_settings.cookies": 1
+        }
+      }
+    }
+  }
+}
