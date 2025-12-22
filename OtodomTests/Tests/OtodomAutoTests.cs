@@ -14,6 +14,9 @@ namespace OtodomTests.Steps
     {
 
         private MainPage mainPage;
+        private LoginPage loginPage;
+        private ResultsPage resultsPage;
+        private OfferPage offerPage;
 
         int priceMin = 1;
         int priceMax = 10000;
@@ -55,9 +58,10 @@ namespace OtodomTests.Steps
         [When(@"I login")]
         public void WhenIlogin()
         {
-            mainPage.setUsername(username);
-            mainPage.setPassword(password);
-            mainPage.clickLoginButton();
+            loginPage = new LoginPage();
+            loginPage.setUsername(username);
+            loginPage.setPassword(password);
+            loginPage.clickLoginButton();
         }
 
         [Then(@"I see that I am logged in")]
@@ -94,13 +98,14 @@ namespace OtodomTests.Steps
         [Then(@"I see that a price result is in the selected range")]
         public void ThenISeeThatAPriceResultIsInTheSelectedRange()
         {
-            var tempoPrice = mainPage.getPriceResult();
+            resultsPage = new ResultsPage();
+            var tempoPrice = resultsPage.getPriceResult();
             String price = tempoPrice.Text;
             var varPrice = Regex.Replace(price, @"[^\d]", "");
             int cleanPrice = int.Parse(varPrice, CultureInfo.InvariantCulture);
             Assert.That(cleanPrice, Is.InRange(priceMin, priceMax));
 
-            Assert.That(mainPage.getSearchingResult().State.IsDisplayed, Is.True);
+            Assert.That(resultsPage.getSearchingResult().State.IsDisplayed, Is.True);
         }
 
         [When(@"I set a surface areas")]
@@ -117,7 +122,7 @@ namespace OtodomTests.Steps
         [Then(@"I see that surface areas are in the selected range")]
         public void ThenISeeThatSurfaceAreasAreInTheSelectedRange()
         {
-            var tempoSize = mainPage.getApartSizes();
+            var tempoSize = resultsPage.getApartSizes();
             string size = tempoSize.Text;
             var varSize = size.Replace("m²", "").Trim();
             double cleanSize = double.Parse(varSize, CultureInfo.InvariantCulture);
@@ -135,18 +140,19 @@ namespace OtodomTests.Steps
         [Then(@"I see that price and rooms and surface are valid")]
         public void ThenISeeThatPriceAndRoomsAndSurfaceAreValid()
         {
-            var tempoPrice = mainPage.getPriceOutput();
+            offerPage = new OfferPage();
+            var tempoPrice = offerPage.getPriceOutput();
             String price = tempoPrice.Text;
             var varPrice = Regex.Replace(price, @"[^\d]", "");
             int cleanPrice = int.Parse(varPrice, CultureInfo.InvariantCulture);
             Assert.That(cleanPrice, Is.InRange(priceMin, priceMax));
 
-            var tempoRooms = mainPage.getRoomsOutput();
+            var tempoRooms = offerPage.getRoomsOutput();
             String rooms = tempoRooms.Text;
             int cleanRooms = int.Parse(rooms, CultureInfo.InvariantCulture);
             Assert.That(cleanRooms, Is.EqualTo(roomsCount));
 
-            var tempoSize = mainPage.getSurfaceOutput();
+            var tempoSize = offerPage.getSurfaceOutput();
             string size = tempoSize.Text;
             var varSize = size.Replace("m²", "").Trim();
             double cleanSize = double.Parse(varSize, CultureInfo.InvariantCulture);
