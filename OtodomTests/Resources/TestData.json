@@ -1,0 +1,14 @@
+{
+  "MainPageUrl": "https://www.otodom.pl/",
+  "LoginPageUrl": "https://login.otodom.pl/",
+  "OfferPageUrl": "https://www.otodom.pl/pl/oferta/",
+  "ResultsPageUrl": "https://www.otodom.pl/pl/wyniki/",
+  "MinPrice": 1,
+  "MaxPrice": 10000,
+  "MinArea": 40,
+  "MaxArea": 80,
+  "RoomsCount": 2,
+  "CityName": "Warszawa",
+  "Password": "Warhammer41k./",
+  "Username": "ilya.suhaka@kaseya.com"
+}
