@@ -2,13 +2,14 @@
 using Aquality.Selenium.Forms;
 using Aquality.Selenium.Browsers;
 using OpenQA.Selenium;
+using OtodomTests.Hooks;
+using OtodomTests.Interfaces;
 
 namespace OtodomTests.Pages
 {
-    public class LoginPage : Form
+    public class LoginPage : Form, ILoginPage
     {
-
-        private readonly String loginPageUrl = "https://login.otodom.pl/";
+        private readonly string loginPageUrl = TestData.LoginPageUrl;
 
         private readonly ITextBox username = ElementFactory.GetTextBox(By.XPath("//input[@id='username' and @name='username']"), "Username");
         private readonly ITextBox password = ElementFactory.GetTextBox(By.XPath("//input[@id='password' and @name='password']"), "Password");
@@ -16,20 +17,20 @@ namespace OtodomTests.Pages
 
         public LoginPage() : base(By.TagName("body"), "Login Page") { }
 
-        public void setUsername(String usernameValue)
-        {
-            username.ClearAndType(usernameValue);
-        }
+        public void Open()
+        { AqualityServices.Browser.GoTo(loginPageUrl); }
 
-        public void setPassword(String passwordValue)
-        {
-            password.ClearAndType(passwordValue);
-        }
+        public void ClosePage()
+        { AqualityServices.Browser.Quit(); }
 
-        public void clickLoginButton()
-        {
-            loginButton.Click();
-        }
+        public void SetUsername(String usernameValue)
+        { username.ClearAndType(usernameValue); }
+
+        public void SetPassword(String passwordValue)
+        { password.ClearAndType(passwordValue); }
+
+        public void ClickLoginButton()
+        { loginButton.Click(); }
 
     }
 }

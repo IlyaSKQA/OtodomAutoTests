@@ -2516,3 +2516,504 @@
 2025-12-22 16:29:50.7492 INFO Text Field 'Rooms result' :: Element's text: [3] 
 2025-12-22 16:29:50.8380 INFO Closing browser 
 2025-12-22 16:29:51.4011 INFO Browser closed 
+2025-12-30 16:28:08.5535 INFO Starting test run 
+2025-12-30 16:28:20.3009 INFO Browser started and maximized 
+2025-12-30 16:30:15.0464 INFO Starting test run 
+2025-12-30 16:30:24.0363 INFO Browser started and maximized 
+2025-12-30 16:32:39.9374 INFO Starting test run 
+2025-12-30 16:32:49.2470 INFO Browser started and maximized 
+2025-12-30 16:33:48.4747 INFO Starting test run 
+2025-12-30 16:33:56.9463 INFO Browser started and maximized 
+2025-12-30 16:35:47.8623 INFO Starting test run 
+2025-12-30 16:35:56.2700 INFO Browser started and maximized 
+2025-12-30 16:37:09.3423 INFO Starting test run 
+2025-12-30 16:37:19.1925 INFO Browser started and maximized 
+2025-12-30 17:02:54.6351 INFO Starting test run 
+2025-12-30 17:03:04.1869 INFO Browser started and maximized 
+2025-12-30 17:05:43.7105 INFO Starting test run 
+2025-12-30 17:05:53.0464 INFO Browser started and maximized 
+2025-12-30 17:08:22.3125 INFO Starting test run 
+2025-12-30 17:08:31.3294 INFO Browser started and maximized 
+2025-12-30 17:16:43.9179 INFO Starting test run 
+2025-12-30 17:16:53.2180 INFO Browser started and maximized 
+2025-12-30 17:20:42.5947 INFO Starting test run 
+2025-12-30 17:20:51.8514 INFO Browser started and maximized 
+2025-12-30 17:21:51.1393 INFO Starting test run 
+2025-12-30 17:22:00.1313 INFO Browser started and maximized 
+2025-12-30 17:22:53.8283 INFO Starting test run 
+2025-12-30 17:23:03.5276 INFO Browser started and maximized 
+2025-12-30 17:23:03.5613 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-30 17:23:04.1925 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-30 17:23:04.8178 INFO Waiting for page to load 
+2025-12-30 17:23:05.8008 INFO Button 'My Account' :: Clicking 
+2025-12-30 17:23:05.9032 INFO Waiting for page to load 
+2025-12-30 17:23:05.9093 INFO Text Field 'Username' :: Clearing 
+2025-12-30 17:23:05.9093 INFO Text Field 'Username' :: Typing 'Warhammer41k./' 
+2025-12-30 17:23:11.5574 INFO Text Field 'Password' :: Clearing 
+2025-12-30 17:23:11.5574 INFO Text Field 'Password' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-30 17:23:11.7614 INFO Button 'Login button' :: Clicking 
+2025-12-30 17:23:11.8318 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-30 17:24:30.4866 INFO Starting test run 
+2025-12-30 17:24:39.6308 INFO Browser started and maximized 
+2025-12-30 17:24:39.6584 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-30 17:24:40.5056 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-30 17:24:41.1173 INFO Waiting for page to load 
+2025-12-30 17:24:42.0353 INFO Button 'My Account' :: Clicking 
+2025-12-30 17:24:42.1902 INFO Waiting for page to load 
+2025-12-30 17:24:42.1902 INFO Text Field 'Username' :: Clearing 
+2025-12-30 17:24:42.1902 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-30 17:24:49.9351 INFO Text Field 'Password' :: Clearing 
+2025-12-30 17:24:49.9351 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-30 17:24:50.0771 INFO Button 'Login button' :: Clicking 
+2025-12-30 17:24:50.1764 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-30 17:24:52.5863 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-30 17:24:52.6505 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-30 17:24:52.7510 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-30 17:24:52.8130 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-30 17:24:52.8705 INFO Text Field 'City Field' :: Clicking 
+2025-12-30 17:24:52.9655 INFO Waiting for page to load 
+2025-12-30 17:24:52.9849 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-30 17:24:53.0521 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-30 17:24:53.5209 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-30 17:24:53.9520 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-30 17:24:54.1092 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 17:24:54.2296 INFO Waiting for page to load 
+2025-12-30 17:24:54.2296 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 17:24:54.2296 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-30 17:24:54.3177 INFO Waiting for page to load 
+2025-12-30 17:24:54.3177 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 17:24:54.3177 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-30 17:24:54.4337 INFO Waiting for page to load 
+2025-12-30 17:24:54.4395 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-30 17:24:54.5283 INFO Button 'Choose Distance' :: Clicking 
+2025-12-30 17:24:54.5942 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 17:24:54.8072 INFO Waiting for page to load 
+2025-12-30 17:24:54.8228 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-30 17:24:56.7217 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 17:24:56.7621 INFO Text Field 'Price Result' :: Element's text: [3200 zł] 
+2025-12-30 17:24:56.8046 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 17:24:56.8995 INFO Waiting for page to load 
+2025-12-30 17:24:56.8995 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 17:24:57.0597 INFO Waiting for page to load 
+2025-12-30 17:24:57.0647 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 17:24:57.3792 INFO Waiting for page to load 
+2025-12-30 17:24:57.3950 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-30 17:24:57.3950 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-30 17:24:57.5150 INFO Waiting for page to load 
+2025-12-30 17:24:57.5259 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-30 17:24:57.5259 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-30 17:24:57.6350 INFO Waiting for page to load 
+2025-12-30 17:24:57.6350 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 17:24:57.7470 INFO Waiting for page to load 
+2025-12-30 17:24:57.7604 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-30 17:24:57.8346 INFO Text Field 'Apartment Size' :: Element's text: [53 m²] 
+2025-12-30 17:24:57.8437 INFO Button 'Rooms Count' :: Clicking 
+2025-12-30 17:25:03.2590 INFO Waiting for page to load 
+2025-12-30 17:25:03.3207 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 17:25:03.6110 INFO Waiting for page to load 
+2025-12-30 17:25:03.6110 INFO Button 'Picking Up Offer' :: Clicking 
+2025-12-30 17:25:04.0828 INFO Waiting for page to load 
+2025-12-30 17:25:04.1020 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 17:25:04.7556 INFO Text Field 'Price Result' :: Element's text: [6 000 zł] 
+2025-12-30 17:25:04.7556 INFO Text Field 'Rooms result' :: Getting text from element 
+2025-12-30 17:25:04.8514 INFO Text Field 'Rooms result' :: Element's text: [2] 
+2025-12-30 17:25:04.8514 INFO Text Field 'Surface Result' :: Getting text from element 
+2025-12-30 17:25:04.8782 INFO Text Field 'Surface Result' :: Element's text: [50 m²] 
+2025-12-30 22:36:46.5701 INFO Starting test run 
+2025-12-30 22:36:54.5457 INFO Browser started and maximized 
+2025-12-30 22:36:54.5754 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-30 22:36:55.6428 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-30 22:36:56.2783 INFO Waiting for page to load 
+2025-12-30 22:36:57.0351 INFO Button 'My Account' :: Clicking 
+2025-12-30 22:36:57.0923 INFO Waiting for page to load 
+2025-12-30 22:36:57.0966 INFO Text Field 'Username' :: Clearing 
+2025-12-30 22:36:57.0966 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-30 22:36:58.6768 INFO Text Field 'Password' :: Clearing 
+2025-12-30 22:36:58.6768 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-30 22:36:59.1030 INFO Button 'Login button' :: Clicking 
+2025-12-30 22:36:59.3373 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-30 22:37:01.4649 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-30 22:37:01.5388 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-30 22:37:01.9473 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-30 22:37:02.0103 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-30 22:37:02.0767 INFO Text Field 'City Field' :: Clicking 
+2025-12-30 22:37:02.1691 INFO Waiting for page to load 
+2025-12-30 22:37:02.1733 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-30 22:37:02.2529 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-30 22:37:02.6561 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-30 22:37:03.0489 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-30 22:37:03.1546 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 22:37:03.2896 INFO Waiting for page to load 
+2025-12-30 22:37:03.3064 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 22:37:03.3064 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-30 22:37:03.4289 INFO Waiting for page to load 
+2025-12-30 22:37:03.4440 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 22:37:03.4440 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-30 22:37:03.6176 INFO Waiting for page to load 
+2025-12-30 22:37:03.6176 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-30 22:37:03.7305 INFO Button 'Choose Distance' :: Clicking 
+2025-12-30 22:37:03.8203 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 22:37:04.0622 INFO Waiting for page to load 
+2025-12-30 22:37:04.0829 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-30 22:37:05.6099 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 22:37:05.6399 INFO Text Field 'Price Result' :: Element's text: [4000 zł] 
+2025-12-30 22:37:05.6601 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 22:37:05.7250 INFO Waiting for page to load 
+2025-12-30 22:37:05.7250 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 22:37:05.7685 INFO Waiting for page to load 
+2025-12-30 22:37:05.7685 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 22:37:05.8168 INFO Waiting for page to load 
+2025-12-30 22:37:05.8168 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-30 22:37:05.8168 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-30 22:37:05.9041 INFO Waiting for page to load 
+2025-12-30 22:37:05.9112 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-30 22:37:05.9112 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-30 22:37:06.0001 INFO Waiting for page to load 
+2025-12-30 22:37:06.0001 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 22:37:06.1058 INFO Waiting for page to load 
+2025-12-30 22:37:06.1122 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-30 22:37:06.1519 INFO Text Field 'Apartment Size' :: Element's text: [52 m²] 
+2025-12-30 22:37:06.1635 INFO Button 'Rooms Count' :: Clicking 
+2025-12-30 22:37:06.3071 INFO Waiting for page to load 
+2025-12-30 22:37:06.3152 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 22:37:06.3789 INFO Waiting for page to load 
+2025-12-30 22:37:06.3789 INFO Button 'Picking Up Offer' :: Clicking 
+2025-12-30 22:37:07.2205 INFO Waiting for page to load 
+2025-12-30 22:37:07.2205 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 22:37:07.6263 INFO Text Field 'Price Result' :: Element's text: [3 990 zł] 
+2025-12-30 22:37:07.6263 INFO Text Field 'Rooms result' :: Getting text from element 
+2025-12-30 22:37:07.6605 INFO Text Field 'Rooms result' :: Element's text: [2] 
+2025-12-30 22:37:07.6605 INFO Text Field 'Surface Result' :: Getting text from element 
+2025-12-30 22:37:07.6941 INFO Text Field 'Surface Result' :: Element's text: [56 m²] 
+2025-12-30 22:37:07.6941 INFO Closing browser 
+2025-12-30 22:37:08.3794 INFO Browser closed 
+2025-12-30 22:53:23.0762 INFO Starting test run 
+2025-12-30 22:53:31.8057 INFO Browser started and maximized 
+2025-12-30 22:53:31.8289 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-30 22:53:33.4393 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-30 22:53:33.7777 INFO Waiting for page to load 
+2025-12-30 22:53:34.7486 INFO Button 'My Account' :: Clicking 
+2025-12-30 22:53:34.7998 INFO Waiting for page to load 
+2025-12-30 22:53:34.7998 INFO Text Field 'Username' :: Clearing 
+2025-12-30 22:53:34.7998 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-30 22:53:42.4541 INFO Text Field 'Password' :: Clearing 
+2025-12-30 22:53:42.4541 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-30 22:53:42.6174 INFO Button 'Login button' :: Clicking 
+2025-12-30 22:53:42.7008 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-30 22:53:44.7699 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-30 22:53:44.8280 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-30 22:53:45.3730 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-30 22:53:45.4466 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-30 22:53:45.5198 INFO Text Field 'City Field' :: Clicking 
+2025-12-30 22:53:45.5823 INFO Waiting for page to load 
+2025-12-30 22:53:45.6098 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-30 22:53:45.6759 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-30 22:53:46.0711 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-30 22:53:46.4411 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-30 22:53:46.5115 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 22:53:46.5728 INFO Waiting for page to load 
+2025-12-30 22:53:46.5728 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 22:53:46.5728 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-30 22:53:46.6424 INFO Waiting for page to load 
+2025-12-30 22:53:46.6424 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 22:53:46.6424 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-30 22:53:46.7534 INFO Waiting for page to load 
+2025-12-30 22:53:46.7534 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-30 22:53:46.8299 INFO Button 'Choose Distance' :: Clicking 
+2025-12-30 22:53:46.9591 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 22:53:47.0470 INFO Waiting for page to load 
+2025-12-30 22:53:47.0470 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-30 22:54:05.7151 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 22:54:05.7506 INFO Text Field 'Price Result' :: Element's text: [2200 zł] 
+2025-12-30 22:54:05.7857 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 22:54:05.8658 INFO Waiting for page to load 
+2025-12-30 22:54:05.8658 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 22:54:05.9316 INFO Waiting for page to load 
+2025-12-30 22:54:05.9316 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 22:54:05.9829 INFO Waiting for page to load 
+2025-12-30 22:54:06.0162 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-30 22:54:06.0162 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-30 22:54:06.5461 INFO Waiting for page to load 
+2025-12-30 22:54:06.5509 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-30 22:54:06.5509 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-30 22:54:06.6733 INFO Waiting for page to load 
+2025-12-30 22:54:06.6733 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 22:54:06.7970 INFO Waiting for page to load 
+2025-12-30 22:54:06.7970 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-30 22:54:06.8527 INFO Text Field 'Apartment Size' :: Element's text: [28 m²] 
+2025-12-30 23:54:53.7463 INFO Starting test run 
+2025-12-30 23:55:03.4505 INFO Browser started and maximized 
+2025-12-30 23:55:03.4780 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-30 23:55:04.2836 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-30 23:55:04.7227 INFO Waiting for page to load 
+2025-12-30 23:55:05.5240 INFO Button 'My Account' :: Clicking 
+2025-12-30 23:55:05.6054 INFO Waiting for page to load 
+2025-12-30 23:55:05.6367 INFO Text Field 'Username' :: Clearing 
+2025-12-30 23:55:05.6367 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-30 23:55:06.8063 INFO Text Field 'Password' :: Clearing 
+2025-12-30 23:55:06.8063 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-30 23:55:07.3808 INFO Button 'Login button' :: Clicking 
+2025-12-30 23:55:07.4826 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-30 23:55:09.5028 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-30 23:55:09.6332 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-30 23:55:09.7304 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-30 23:55:09.7842 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-30 23:55:09.8637 INFO Text Field 'City Field' :: Clicking 
+2025-12-30 23:55:09.9309 INFO Waiting for page to load 
+2025-12-30 23:55:09.9491 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-30 23:55:10.0120 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-30 23:55:10.4416 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-30 23:55:10.8249 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-30 23:55:10.8941 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 23:55:10.9581 INFO Waiting for page to load 
+2025-12-30 23:55:10.9581 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 23:55:10.9581 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-30 23:55:11.0340 INFO Waiting for page to load 
+2025-12-30 23:55:11.0340 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 23:55:11.0340 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-30 23:55:11.1132 INFO Waiting for page to load 
+2025-12-30 23:55:11.1132 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-30 23:55:11.1819 INFO Button 'Choose Distance' :: Clicking 
+2025-12-30 23:55:11.2419 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 23:55:11.3312 INFO Waiting for page to load 
+2025-12-30 23:55:11.3312 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-30 23:55:12.9821 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 23:55:13.0241 INFO Text Field 'Price Result' :: Element's text: [3200 zł] 
+2025-12-30 23:55:13.0478 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-30 23:55:13.2609 INFO Waiting for page to load 
+2025-12-30 23:55:13.2609 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-30 23:55:13.3091 INFO Waiting for page to load 
+2025-12-30 23:55:13.3135 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-30 23:55:13.3520 INFO Waiting for page to load 
+2025-12-30 23:55:13.3520 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-30 23:55:13.3520 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-30 23:55:13.4601 INFO Waiting for page to load 
+2025-12-30 23:55:13.4601 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-30 23:55:13.4601 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-30 23:55:13.5572 INFO Waiting for page to load 
+2025-12-30 23:55:13.5572 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 23:55:13.6712 INFO Waiting for page to load 
+2025-12-30 23:55:13.6798 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-30 23:55:13.7209 INFO Text Field 'Apartment Size' :: Element's text: [45 m²] 
+2025-12-30 23:55:13.7209 INFO Button 'Rooms Count' :: Clicking 
+2025-12-30 23:55:13.8211 INFO Waiting for page to load 
+2025-12-30 23:55:13.8211 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-30 23:55:13.8968 INFO Waiting for page to load 
+2025-12-30 23:55:13.8968 INFO Button 'Picking Up Offer' :: Clicking 
+2025-12-30 23:55:13.9972 INFO Waiting for page to load 
+2025-12-30 23:55:14.0048 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-30 23:55:14.4777 INFO Text Field 'Price Result' :: Element's text: [3 200 zł] 
+2025-12-30 23:55:14.4777 INFO Text Field 'Rooms result' :: Getting text from element 
+2025-12-30 23:55:14.5191 INFO Text Field 'Rooms result' :: Element's text: [2] 
+2025-12-30 23:55:14.5191 INFO Text Field 'Surface Result' :: Getting text from element 
+2025-12-30 23:55:14.5435 INFO Text Field 'Surface Result' :: Element's text: [45 m²] 
+2025-12-31 00:08:21.5670 INFO Starting test run 
+2025-12-31 00:08:30.3423 INFO Browser started and maximized 
+2025-12-31 00:08:30.3650 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-31 00:08:30.9705 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-31 00:08:31.5305 INFO Waiting for page to load 
+2025-12-31 00:08:32.4511 INFO Button 'My Account' :: Clicking 
+2025-12-31 00:08:32.5248 INFO Waiting for page to load 
+2025-12-31 00:08:32.5248 INFO Text Field 'Username' :: Clearing 
+2025-12-31 00:08:32.5248 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-31 00:08:33.7703 INFO Text Field 'Password' :: Clearing 
+2025-12-31 00:08:33.7703 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-31 00:08:34.2779 INFO Button 'Login button' :: Clicking 
+2025-12-31 00:08:34.3682 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-31 00:08:36.7492 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-31 00:08:36.8186 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-31 00:08:36.9132 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-31 00:08:36.9840 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-31 00:08:37.0651 INFO Text Field 'City Field' :: Clicking 
+2025-12-31 00:08:37.1585 INFO Waiting for page to load 
+2025-12-31 00:08:37.1585 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-31 00:08:37.2301 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-31 00:08:37.6131 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-31 00:08:37.9874 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-31 00:08:38.0597 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-31 00:08:38.1285 INFO Waiting for page to load 
+2025-12-31 00:08:38.1285 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-31 00:08:38.1285 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-31 00:08:38.1956 INFO Waiting for page to load 
+2025-12-31 00:08:38.1956 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-31 00:08:38.1956 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-31 00:08:38.2921 INFO Waiting for page to load 
+2025-12-31 00:08:38.2965 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-31 00:08:38.3622 INFO Button 'Choose Distance' :: Clicking 
+2025-12-31 00:08:38.4232 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:08:38.5074 INFO Waiting for page to load 
+2025-12-31 00:08:38.5074 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-31 00:08:40.1267 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-31 00:08:40.1668 INFO Text Field 'Price Result' :: Element's text: [2800 zł] 
+2025-12-31 00:08:40.1894 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-31 00:08:40.2600 INFO Waiting for page to load 
+2025-12-31 00:08:40.2600 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-31 00:08:40.3053 INFO Waiting for page to load 
+2025-12-31 00:08:40.3053 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-31 00:08:40.4857 INFO Waiting for page to load 
+2025-12-31 00:08:40.4857 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-31 00:08:40.4857 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-31 00:08:40.5812 INFO Waiting for page to load 
+2025-12-31 00:08:40.5812 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-31 00:08:40.5812 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-31 00:08:40.6762 INFO Waiting for page to load 
+2025-12-31 00:08:40.6762 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:08:40.7699 INFO Waiting for page to load 
+2025-12-31 00:08:40.7699 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-31 00:08:40.8102 INFO Text Field 'Apartment Size' :: Element's text: [24.45 m²] 
+2025-12-31 00:35:33.1533 INFO Starting test run 
+2025-12-31 00:35:41.3135 INFO Browser started and maximized 
+2025-12-31 00:35:41.3452 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-31 00:35:42.5115 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-31 00:35:43.1140 INFO Waiting for page to load 
+2025-12-31 00:35:44.1348 INFO Button 'My Account' :: Clicking 
+2025-12-31 00:35:44.1807 INFO Waiting for page to load 
+2025-12-31 00:35:44.1807 INFO Text Field 'Username' :: Clearing 
+2025-12-31 00:35:44.1807 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-31 00:35:46.2051 INFO Text Field 'Password' :: Clearing 
+2025-12-31 00:35:46.2051 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-31 00:35:46.3356 INFO Button 'Login button' :: Clicking 
+2025-12-31 00:35:46.4594 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-31 00:35:50.1248 INFO Browser started and maximized 
+2025-12-31 00:35:50.1248 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-31 00:35:51.0715 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-31 00:35:51.9705 INFO Waiting for page to load 
+2025-12-31 00:35:51.9861 INFO Button 'My Account' :: Clicking 
+2025-12-31 00:35:52.0868 INFO Waiting for page to load 
+2025-12-31 00:35:52.1019 INFO Text Field 'Username' :: Clearing 
+2025-12-31 00:35:52.1019 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-31 00:35:53.5154 INFO Text Field 'Password' :: Clearing 
+2025-12-31 00:35:53.5154 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-31 00:35:54.0968 INFO Button 'Login button' :: Clicking 
+2025-12-31 00:35:54.2580 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-31 00:35:56.3364 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-31 00:35:56.5811 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-31 00:35:56.6664 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-31 00:35:56.7356 INFO Text Field 'City Field' :: Clicking 
+2025-12-31 00:35:56.8030 INFO Waiting for page to load 
+2025-12-31 00:35:56.8030 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-31 00:35:56.8673 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-31 00:35:57.2633 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-31 00:35:57.6486 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-31 00:35:57.7300 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-31 00:35:57.7972 INFO Waiting for page to load 
+2025-12-31 00:35:57.7972 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-31 00:35:57.7972 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-31 00:35:57.8706 INFO Waiting for page to load 
+2025-12-31 00:35:57.8706 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-31 00:35:57.8706 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-31 00:35:57.9584 INFO Waiting for page to load 
+2025-12-31 00:35:57.9584 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-31 00:35:58.0279 INFO Button 'Choose Distance' :: Clicking 
+2025-12-31 00:35:58.0972 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:35:58.1881 INFO Waiting for page to load 
+2025-12-31 00:35:58.2043 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-31 00:36:00.1929 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-31 00:36:00.3126 INFO Text Field 'Price Result' :: Element's text: [4000 zł] 
+2025-12-31 00:36:00.5305 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-31 00:36:00.7780 INFO Waiting for page to load 
+2025-12-31 00:36:00.7836 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-31 00:36:00.8286 INFO Waiting for page to load 
+2025-12-31 00:36:00.8286 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-31 00:36:00.8819 INFO Waiting for page to load 
+2025-12-31 00:36:00.8975 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-31 00:36:00.8975 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-31 00:36:00.9938 INFO Waiting for page to load 
+2025-12-31 00:36:00.9938 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-31 00:36:00.9938 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-31 00:36:01.1075 INFO Waiting for page to load 
+2025-12-31 00:36:01.1123 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:36:01.2451 INFO Waiting for page to load 
+2025-12-31 00:36:01.2529 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-31 00:36:01.3072 INFO Text Field 'Apartment Size' :: Element's text: [40 m²] 
+2025-12-31 00:36:01.3072 INFO Button 'Rooms Count' :: Clicking 
+2025-12-31 00:36:01.4105 INFO Waiting for page to load 
+2025-12-31 00:36:01.4105 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:36:01.5048 INFO Waiting for page to load 
+2025-12-31 00:36:01.5048 INFO Button 'Picking Up Offer' :: Clicking 
+2025-12-31 00:36:01.6840 INFO Waiting for page to load 
+2025-12-31 00:36:01.7115 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-31 00:36:02.3869 INFO Text Field 'Price Result' :: Element's text: [4 000 zł] 
+2025-12-31 00:36:02.3869 INFO Text Field 'Rooms result' :: Getting text from element 
+2025-12-31 00:36:02.4067 INFO Text Field 'Rooms result' :: Element's text: [2] 
+2025-12-31 00:36:02.4067 INFO Text Field 'Surface Result' :: Getting text from element 
+2025-12-31 00:36:02.4256 INFO Text Field 'Surface Result' :: Element's text: [40 m²] 
+2025-12-31 00:44:37.5728 INFO Starting test run 
+2025-12-31 00:44:46.6461 INFO Browser started and maximized 
+2025-12-31 00:44:46.6729 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-31 00:44:47.3527 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-31 00:44:47.9364 INFO Waiting for page to load 
+2025-12-31 00:44:48.6044 INFO Button 'My Account' :: Clicking 
+2025-12-31 00:44:48.7064 INFO Waiting for page to load 
+2025-12-31 00:44:48.7064 INFO Text Field 'Username' :: Clearing 
+2025-12-31 00:44:48.7064 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-31 00:44:49.9374 INFO Text Field 'Password' :: Clearing 
+2025-12-31 00:44:49.9377 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-31 00:44:50.5591 INFO Button 'Login button' :: Clicking 
+2025-12-31 00:44:50.6599 INFO Button 'My Account Dropdown' :: Clicking 
+2025-12-31 00:44:52.7688 INFO Closing browser 
+2025-12-31 00:44:53.2559 INFO Browser closed 
+2025-12-31 00:44:54.9888 INFO Browser started and maximized 
+2025-12-31 00:44:54.9888 INFO Navigate to URL - 'https://www.otodom.pl/' 
+2025-12-31 00:44:56.0214 INFO Button 'Accept Cookies Button' :: Clicking 
+2025-12-31 00:44:56.2890 INFO Waiting for page to load 
+2025-12-31 00:44:56.3538 INFO Button 'My Account' :: Clicking 
+2025-12-31 00:44:56.6928 INFO Waiting for page to load 
+2025-12-31 00:44:56.7709 INFO Text Field 'Username' :: Clearing 
+2025-12-31 00:44:56.7709 INFO Text Field 'Username' :: Typing 'ilya.suhaka@kaseya.com' 
+2025-12-31 00:44:57.9426 INFO Text Field 'Password' :: Clearing 
+2025-12-31 00:44:57.9426 INFO Text Field 'Password' :: Typing 'Warhammer41k./' 
+2025-12-31 00:44:58.4180 INFO Button 'Login button' :: Clicking 
+2025-12-31 00:44:58.5339 INFO Button 'Apartments Dropdown' :: Clicking 
+2025-12-31 00:45:00.3923 INFO Button 'Choose Apartments' :: Clicking 
+2025-12-31 00:45:00.6744 INFO Button 'Transactions Dropdown' :: Clicking 
+2025-12-31 00:45:00.7332 INFO Button 'Choose Transactions' :: Clicking 
+2025-12-31 00:45:00.8205 INFO Text Field 'City Field' :: Clicking 
+2025-12-31 00:45:00.8879 INFO Waiting for page to load 
+2025-12-31 00:45:00.8947 INFO Button 'Localization Dropdown' :: Clicking 
+2025-12-31 00:45:00.9650 INFO Button 'Choose Mazowieckie Wojewodstwo' :: Clicking 
+2025-12-31 00:45:01.3521 INFO Button 'Picking Up Warszawa' :: Clicking 
+2025-12-31 00:45:01.7206 INFO Button 'Confirm Chosen City' :: Clicking 
+2025-12-31 00:45:01.7822 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-31 00:45:01.8311 INFO Waiting for page to load 
+2025-12-31 00:45:01.8311 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-31 00:45:01.8311 INFO Text Field 'Price Min Field' :: Typing '1' 
+2025-12-31 00:45:01.8865 INFO Waiting for page to load 
+2025-12-31 00:45:01.8865 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-31 00:45:01.8865 INFO Text Field 'Price Max Field' :: Typing '10000' 
+2025-12-31 00:45:01.9609 INFO Waiting for page to load 
+2025-12-31 00:45:01.9609 INFO Button 'Distance Dropdown' :: Clicking 
+2025-12-31 00:45:02.0211 INFO Button 'Choose Distance' :: Clicking 
+2025-12-31 00:45:02.0796 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:45:02.1667 INFO Waiting for page to load 
+2025-12-31 00:45:02.1815 INFO Button 'Modal Close Button' :: Clicking 
+2025-12-31 00:45:03.7468 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-31 00:45:03.7880 INFO Text Field 'Price Result' :: Element's text: [3200 zł] 
+2025-12-31 00:45:03.8815 INFO Text Field 'Price Min Field' :: Clicking 
+2025-12-31 00:45:04.2585 INFO Waiting for page to load 
+2025-12-31 00:45:04.2585 INFO Text Field 'Price Min Field' :: Clearing 
+2025-12-31 00:45:04.3276 INFO Waiting for page to load 
+2025-12-31 00:45:04.3331 INFO Text Field 'Price Max Field' :: Clearing 
+2025-12-31 00:45:04.3902 INFO Waiting for page to load 
+2025-12-31 00:45:04.4002 INFO Text Field 'Surface Min Field' :: Clearing 
+2025-12-31 00:45:04.4002 INFO Text Field 'Surface Min Field' :: Typing '40' 
+2025-12-31 00:45:04.5338 INFO Waiting for page to load 
+2025-12-31 00:45:04.5338 INFO Text Field 'Surface Max Field' :: Clearing 
+2025-12-31 00:45:04.5338 INFO Text Field 'Surface Max Field' :: Typing '80' 
+2025-12-31 00:45:04.6990 INFO Waiting for page to load 
+2025-12-31 00:45:04.7111 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:45:04.9214 INFO Waiting for page to load 
+2025-12-31 00:45:04.9670 INFO Text Field 'Apartment Size' :: Getting text from element 
+2025-12-31 00:45:05.0078 INFO Text Field 'Apartment Size' :: Element's text: [63 m²] 
+2025-12-31 00:45:05.0078 INFO Button 'Rooms Count' :: Clicking 
+2025-12-31 00:45:05.1193 INFO Waiting for page to load 
+2025-12-31 00:45:05.1288 INFO Button 'Apartments Search Button' :: Clicking 
+2025-12-31 00:45:05.2462 INFO Waiting for page to load 
+2025-12-31 00:45:05.2534 INFO Button 'Picking Up Offer' :: Clicking 
+2025-12-31 00:45:05.5645 INFO Waiting for page to load 
+2025-12-31 00:45:05.5984 INFO Text Field 'Price Result' :: Getting text from element 
+2025-12-31 00:45:06.5629 INFO Text Field 'Price Result' :: Element's text: [3 200 zł] 
+2025-12-31 00:45:06.5629 INFO Text Field 'Rooms result' :: Getting text from element 
+2025-12-31 00:45:06.6092 INFO Text Field 'Rooms result' :: Element's text: [3] 
+2025-12-31 00:45:06.7160 INFO Closing browser 
+2025-12-31 00:45:07.3186 INFO Browser closed 

@@ -9,6 +9,7 @@ C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\nunit
 C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\testcentric.engine.metadata.dll
 C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
 C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\AqualityConfiguration.json
+C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\Resources\TestData.json
 C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\OtodomTests.deps.json
 C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\OtodomTests.runtimeconfig.json
 C:\Users\ilya.suhaka\source\repos\OtodomTests\OtodomTests\bin\Debug\net8.0\OtodomTests.dll

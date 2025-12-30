@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OtodomTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b8ba6de4782a0c718ec67b9f4417b0f0c420c88")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+568f9eeef6886daf8496d62872d4c970582880a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("OtodomTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OtodomTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

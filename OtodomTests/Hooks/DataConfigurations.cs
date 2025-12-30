@@ -15,9 +15,7 @@ namespace OtodomTests.Hooks
                 .Build();
         }
 
-        public static AppSettings GetAppSettings()
-        {
-            return _configuration.GetSection("AppSettings").Get<AppSettings>();
-        }
+        public static TestData GetTestData()
+        { return _configuration.GetSection("AppSettings").Get<TestData>() ?? throw new InvalidOperationException("AppSettings section is missing or invalid in the configuration."); }
     }
 }
